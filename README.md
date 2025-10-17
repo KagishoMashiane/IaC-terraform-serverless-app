@@ -7,7 +7,7 @@ This project bulds a serverless cloud-based banking website using AWS services m
 
 <h2>Resources and Utilities Used</h2>
 
-- <b>GenAI</b>
+- <b>GenAI - Code</b>
 - <b>Terraform - IaC</b>
 - <b>AWS S3 (HTML, CSS, JS)</b>
 - <b>AWS Lambda - Lambda Function</b>
@@ -16,6 +16,7 @@ This project bulds a serverless cloud-based banking website using AWS services m
 <h2>Environments Used </h2>
 
 - <b>VS Code</b>
+- <b>AWS</b>
 
 <h2>Project Walk-Through:</h2>
 
@@ -44,29 +45,30 @@ Creating an outputs.tf:  <br/>
 <img src="https://imgur.com/vwl7COU.png"/>
 <br />
 <br />
-S3 Bucket Creation and Lambda Function Setup:  <br/>
-<img src="https://i.imgur.com/rSs1NfL.png"/>
+Run terraform init, terraform plan, terraform apply:  <br/>
+<img src="https://imgur.com/eDY57g3.png"/>
+<img src="https://imgur.com/JO8VsfZ.png"/>
+<img src="https://imgur.com/WQIYN9o.png"/>
 <br />
 <br />
-API Gateway Configuration and Stack Output:  <br/>
-<img src="https://i.imgur.com/DWH4dpR.png"/>
+Replace API endpoint in script.js to fetch hours:  <br/>
+<img src="https://imgur.com/yBxztI6.png"/>
 <br />
 <br />
-Stack Deployed and API URL:  <br/>
-<img src="https://i.imgur.com/Zr7vYAP.png"/>
+AWS S3 Bucket:  <br/>
+<img src="https://imgur.com/hZ1GYJG.png"/>
 <br />
 <br />
-CloudFormation - Project1Stack and Resources:  <br/>
-<img src="https://i.imgur.com/4NzwJAH.png"/>
-<img src="https://i.imgur.com/NTmGfvc.png"/>
+API Gateway connected to Lambda fuction with hours:  <br/>
+<img src="https://imgur.com/0RSKE0h.png"/>
 <br />
 <br />
-API URL Successfully triggers the Lambda Functions🎉:  <br/>
-<img src="https://i.imgur.com/37HOrcd.png"/>
+Serverless Website successfully launched in AWS:  <br/>
+<img src="https://imgur.com/O78DJwk.png"/>
 <br />
 <br />
 Done - Clean Up to remove all the resources:  <br/>
-<img src="https://i.imgur.com/fwfOwmn.png"/>
+<img src="https://imgur.com/DOJJcXl.png"/>
 </p>
 
 <!--
